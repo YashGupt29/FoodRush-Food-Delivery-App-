@@ -191,4 +191,6 @@
     <string name="invalid_phone_number">Invalid phone number</string>
     <string name="cancel_successful">Cancel Successful</string>
 
+    <string name="mapbox_access_token">YOUR_MAPBOX_SECRET_TOKEN</string>
+
 </resources>
